@@ -1,1 +1,3 @@
---platform=linux/amd64 infiniflow/ragflow:v1.0.0-rc2
+--platform=linux/amd64 docker.io/milvusdb/etcd:3.5.25-r1
+--platform=linux/amd64 milvusdb/minio:RELEASE.2024-12-18T13-15-44Z
+--platform=linux/amd64 milvusdb/milvus:v3.0.5
