@@ -1,1 +1,1 @@
---platform=linux/amd64 registry.k8s.io/sig-storage/snapshot-controller:v8.2.0
+--platform=linux/amd64 ghcr.io/llm-d/llm-d-cpu:latest
